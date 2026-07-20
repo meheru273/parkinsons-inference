@@ -1,0 +1,308 @@
+{
+  "encoder": "cross_attn",
+  "task_name": "DrinkGlas",
+  "total_samples": 974,
+  "total_inferences": 6,
+  "duration_seconds": 2.8304080963134766,
+  "avg_sample_rate_hz": 344.1199879510684,
+  "timing": {
+    "avg_inference_time_ms": 59.40806865692139,
+    "total_inference_time_ms": 356.4484119415283
+  },
+  "power": {
+    "num_measurements": 25,
+    "duration_seconds": 2.7291104793548584,
+    "cpu_percent_avg": 36.692,
+    "cpu_percent_max": 86.3,
+    "cpu_percent_min": 12.5,
+    "cpu_freq_mhz_avg": 1130.0,
+    "cpu_freq_mhz_max": 1298.0,
+    "cpu_freq_mhz_min": 998.0,
+    "memory_percent_avg": 83.10799999999999,
+    "memory_percent_max": 83.2,
+    "memory_percent_min": 83.1,
+    "memory_mb_avg": 13341.6690625,
+    "memory_mb_max": 13347.9609375,
+    "memory_mb_min": 13337.67578125
+  },
+  "detailed_predictions": [
+    {
+      "timestamp": "2026-07-15T16:07:40.348481",
+      "inference_num": 4,
+      "hc_vs_pd_prediction": "Parkinsons",
+      "hc_vs_pd_confidence": 99.95680451393127,
+      "hc_vs_pd_probs": [
+        0.00043190785800106823,
+        0.9995680451393127
+      ],
+      "pd_vs_dd_prediction": "Parkinsons",
+      "pd_vs_dd_confidence": 99.91119503974915,
+      "pd_vs_dd_probs": [
+        0.9991119503974915,
+        0.0008880909299477935
+      ],
+      "inference_time_ms": 69.9775218963623
+    },
+    {
+      "timestamp": "2026-07-15T16:07:41.043906",
+      "inference_num": 5,
+      "hc_vs_pd_prediction": "Healthy",
+      "hc_vs_pd_confidence": 99.99964237213135,
+      "hc_vs_pd_probs": [
+        0.9999964237213135,
+        3.5987111459689913e-06
+      ],
+      "pd_vs_dd_prediction": "Other Disorder",
+      "pd_vs_dd_confidence": 99.99929666519165,
+      "pd_vs_dd_probs": [
+        7.058419669192517e-06,
+        0.9999929666519165
+      ],
+      "inference_time_ms": 61.55085563659668
+    },
+    {
+      "timestamp": "2026-07-15T16:07:41.735673",
+      "inference_num": 6,
+      "hc_vs_pd_prediction": "Healthy",
+      "hc_vs_pd_confidence": 99.99961853027344,
+      "hc_vs_pd_probs": [
+        0.9999961853027344,
+        3.825652129307855e-06
+      ],
+      "pd_vs_dd_prediction": "Other Disorder",
+      "pd_vs_dd_confidence": 99.99926090240479,
+      "pd_vs_dd_probs": [
+        7.347030077653471e-06,
+        0.9999926090240479
+      ],
+      "inference_time_ms": 59.9055290222168
+    }
+  ],
+  "detailed_power_measurements": [
+    {
+      "timestamp": 1784110059.214923,
+      "cpu_percent": 25.5,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 1298.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13338.41796875
+    },
+    {
+      "timestamp": 1784110059.3175278,
+      "cpu_percent": 36.2,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 1298.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13338.51171875
+    },
+    {
+      "timestamp": 1784110059.4180408,
+      "cpu_percent": 17.0,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 1298.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13338.5234375
+    },
+    {
+      "timestamp": 1784110059.5197556,
+      "cpu_percent": 20.3,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13337.80078125
+    },
+    {
+      "timestamp": 1784110059.6238375,
+      "cpu_percent": 28.3,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13337.75390625
+    },
+    {
+      "timestamp": 1784110059.7254083,
+      "cpu_percent": 18.2,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13337.71484375
+    },
+    {
+      "timestamp": 1784110059.8282747,
+      "cpu_percent": 56.4,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13337.70703125
+    },
+    {
+      "timestamp": 1784110059.945252,
+      "cpu_percent": 86.3,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 1298.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13337.67578125
+    },
+    {
+      "timestamp": 1784110060.0736115,
+      "cpu_percent": 35.6,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.2,
+      "memory_mb": 13347.9609375
+    },
+    {
+      "timestamp": 1784110060.2457602,
+      "cpu_percent": 75.0,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 1298.0,
+      "memory_percent": 83.2,
+      "memory_mb": 13347.74609375
+    },
+    {
+      "timestamp": 1784110060.3484812,
+      "cpu_percent": 83.1,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13344.3046875
+    },
+    {
+      "timestamp": 1784110060.4505906,
+      "cpu_percent": 41.5,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 1298.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13343.41796875
+    },
+    {
+      "timestamp": 1784110060.552814,
+      "cpu_percent": 15.7,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13343.40234375
+    },
+    {
+      "timestamp": 1784110060.6551685,
+      "cpu_percent": 18.9,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13343.671875
+    },
+    {
+      "timestamp": 1784110060.7745533,
+      "cpu_percent": 21.8,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13343.67578125
+    },
+    {
+      "timestamp": 1784110060.9407494,
+      "cpu_percent": 54.5,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13342.51171875
+    },
+    {
+      "timestamp": 1784110061.043907,
+      "cpu_percent": 68.0,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 1298.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13342.734375
+    },
+    {
+      "timestamp": 1784110061.1461258,
+      "cpu_percent": 23.6,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 1298.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13342.734375
+    },
+    {
+      "timestamp": 1784110061.249068,
+      "cpu_percent": 12.5,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 1298.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13341.984375
+    },
+    {
+      "timestamp": 1784110061.3519576,
+      "cpu_percent": 33.3,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13341.99609375
+    },
+    {
+      "timestamp": 1784110061.4661562,
+      "cpu_percent": 13.0,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13342.0078125
+    },
+    {
+      "timestamp": 1784110061.6315825,
+      "cpu_percent": 53.1,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13342.17578125
+    },
+    {
+      "timestamp": 1784110061.7356734,
+      "cpu_percent": 45.5,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 1298.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13342.21484375
+    },
+    {
+      "timestamp": 1784110061.8388534,
+      "cpu_percent": 16.7,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 998.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13342.40625
+    },
+    {
+      "timestamp": 1784110061.9440334,
+      "cpu_percent": 17.3,
+      "cpu_temp": null,
+      "cpu_voltage": null,
+      "cpu_freq_mhz": 1298.0,
+      "memory_percent": 83.1,
+      "memory_mb": 13342.67578125
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "cross_attn": {
+    "label": "Cross Attention",
+    "mode": "cross_attn",
+    "avg_latency_ms": 49.49112836966754,
+    "n_tasks": 11
+  },
+  "self_concat": {
+    "label": "Self Attention",
+    "mode": "self_concat",
+    "avg_latency_ms": 33.25829386089611,
+    "n_tasks": 11
+  },
+  "self_interleave": {
+    "label": "Time Interleave",
+    "mode": "self_interleave",
+    "avg_latency_ms": 43.35946510402004,
+    "n_tasks": 11
+  },
+  "single_wrist": {
+    "label": "Single Wrist",
+    "mode": "left_only",
+    "avg_latency_ms": 17.847774476571814,
+    "n_tasks": 11
+  }
+}
